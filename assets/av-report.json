@@ -1,0 +1,59 @@
+{
+  "image_size": {
+    "width": 480,
+    "height": 320
+  },
+  "num_damages": 3,
+  "overall_severity": "moderate",
+  "estimated_repair_usd": {
+    "low": 360,
+    "high": 1000
+  },
+  "damages": [
+    {
+      "label": "scratch",
+      "severity": "minor",
+      "confidence": 0.99,
+      "bbox": [
+        112,
+        112,
+        48,
+        32
+      ],
+      "est_cost_usd": [
+        80,
+        200
+      ]
+    },
+    {
+      "label": "scratch",
+      "severity": "minor",
+      "confidence": 0.99,
+      "bbox": [
+        160,
+        128,
+        48,
+        32
+      ],
+      "est_cost_usd": [
+        80,
+        200
+      ]
+    },
+    {
+      "label": "scratch",
+      "severity": "moderate",
+      "confidence": 0.99,
+      "bbox": [
+        208,
+        144,
+        96,
+        48
+      ],
+      "est_cost_usd": [
+        200,
+        600
+      ]
+    }
+  ]
+}
